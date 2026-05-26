@@ -1,0 +1,1 @@
+A powerful, interactive dashboard designed to transform raw datasets into meaningful insights. It provides real‑time visualizations, automated analytics, and intuitive controls that help users explore data, identify trends, and make informed decisions with ease.
